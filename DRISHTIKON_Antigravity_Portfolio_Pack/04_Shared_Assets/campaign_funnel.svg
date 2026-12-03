@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500">
+<defs><style>
+.title{font:700 46px Inter,Arial,sans-serif;fill:#111827}.sub{font:400 20px Inter,Arial,sans-serif;fill:#64748b}
+.step{font:700 26px Inter,Arial,sans-serif;fill:#fff}.desc{font:400 17px Inter,Arial,sans-serif;fill:#eaf1ff}
+.metric{font:600 16px Inter,Arial,sans-serif;fill:#dbeafe}
+</style></defs>
+<rect width="1200" height="1500" fill="#f8fafc"/>
+<text x="600" y="80" text-anchor="middle" class="title">The Real Estate Enquiry Journey</text>
+<text x="600" y="118" text-anchor="middle" class="sub">One shared funnel for Khatri Estates · Dream Nest · Key Castle Properties</text>
+<g>
+<rect x="170" y="170" width="860" height="130" rx="24" fill="#155eef"/>
+<text x="600" y="222" text-anchor="middle" class="step">01 · AWARENESS</text><text x="600" y="258" text-anchor="middle" class="desc">Meta Ads · Facebook and Instagram · Reach and video views</text>
+<path d="M600 305v55" stroke="#94a3b8" stroke-width="5"/><path d="M585 345l15 18 15-18" fill="none" stroke="#94a3b8" stroke-width="5"/>
+<rect x="205" y="375" width="790" height="130" rx="24" fill="#2469e8"/>
+<text x="600" y="427" text-anchor="middle" class="step">02 · INTEREST</text><text x="600" y="463" text-anchor="middle" class="desc">Creative engagement · Property exploration · Landing-page visits</text>
+<path d="M600 510v55" stroke="#94a3b8" stroke-width="5"/><path d="M585 550l15 18 15-18" fill="none" stroke="#94a3b8" stroke-width="5"/>
+<rect x="240" y="580" width="720" height="130" rx="24" fill="#3978ed"/>
+<text x="600" y="632" text-anchor="middle" class="step">03 · LEAD GENERATION</text><text x="600" y="668" text-anchor="middle" class="desc">Website form or Instant Form · Capture enquiry and preferences</text>
+<path d="M600 715v55" stroke="#94a3b8" stroke-width="5"/><path d="M585 755l15 18 15-18" fill="none" stroke="#94a3b8" stroke-width="5"/>
+<rect x="275" y="785" width="650" height="130" rx="24" fill="#5088f0"/>
+<text x="600" y="837" text-anchor="middle" class="step">04 · QUALIFICATION</text><text x="600" y="873" text-anchor="middle" class="desc">Property type · Location · Budget band · Buying timeline</text>
+<path d="M600 920v55" stroke="#94a3b8" stroke-width="5"/><path d="M585 960l15 18 15-18" fill="none" stroke="#94a3b8" stroke-width="5"/>
+<rect x="310" y="990" width="580" height="130" rx="24" fill="#6b9af2"/>
+<text x="600" y="1042" text-anchor="middle" class="step">05 · SALES FOLLOW-UP</text><text x="600" y="1078" text-anchor="middle" class="desc">Phone · WhatsApp · Consultation · CRM status</text>
+<path d="M600 1125v55" stroke="#94a3b8" stroke-width="5"/><path d="M585 1165l15 18 15-18" fill="none" stroke="#94a3b8" stroke-width="5"/>
+<rect x="345" y="1195" width="510" height="130" rx="24" fill="#155eef"/>
+<text x="600" y="1247" text-anchor="middle" class="step">06 · PROPERTY VISIT</text><text x="600" y="1283" text-anchor="middle" class="desc">Site visit / viewing · Track attendance and next steps</text>
+<text x="600" y="1390" text-anchor="middle" class="sub">Measure lead quality and visits — not just low-cost form submissions.</text>
+</g></svg>

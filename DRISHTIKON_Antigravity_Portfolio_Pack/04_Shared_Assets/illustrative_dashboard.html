@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DRISHTIKON — Illustrative Campaign Dashboard</title>
+<style>
+:root{--blue:#155eef;--ink:#101828;--muted:#667085;--line:#e7eaf0;--bg:#f7f8fa}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:1180px;margin:0 auto;padding:56px 24px}.eyebrow{color:var(--blue);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:11px}
+h1{font-size:clamp(32px,5vw,54px);line-height:1.05;letter-spacing:-.045em;margin:12px 0}.muted{color:var(--muted)}
+.notice{background:#fff8e6;border:1px solid #f5df9a;border-radius:14px;padding:14px 16px;margin:24px 0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:24px 0}
+.card{background:white;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 4px 18px #10182808}
+.kpi{font-size:30px;font-weight:750;letter-spacing:-.04em}.label{font-size:12px;color:var(--muted)}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}th,td{text-align:left;padding:14px;border-bottom:1px solid var(--line);font-size:13px}th{color:var(--muted);font-weight:600;background:#fafbfc}
+.chart{display:flex;gap:18px;align-items:end;height:210px;padding:20px 10px 0}.barwrap{flex:1;text-align:center}.bar{background:linear-gradient(180deg,#4c86ff,var(--blue));border-radius:10px 10px 3px 3px;min-height:8px}.barlabel{font-size:12px;color:var(--muted);margin-top:8px}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}main{padding:36px 16px}table{display:block;overflow-x:auto;white-space:nowrap}}
+</style></head><body><main>
+<div class="eyebrow">DRISHTIKON · Portfolio concept</div><h1>Campaign performance,<br>made clearer.</h1>
+<p class="muted">A combined view of three hypothetical real estate campaigns.</p>
+<div class="notice"><b>Illustrative sample data only.</b> These figures are invented for portfolio demonstration. They are not actual campaign results, client results or performance guarantees.</div>
+<div class="grid">
+<div class="card"><div class="label">Total ad spend</div><div class="kpi">₹44,800</div><div class="label">Across all three concepts</div></div>
+<div class="card"><div class="label">Total leads</div><div class="kpi">168</div><div class="label">Enquiry submissions</div></div>
+<div class="card"><div class="label">Qualified leads</div><div class="kpi">71</div><div class="label">42.3% of enquiries</div></div>
+<div class="card"><div class="label">Total impressions</div><div class="kpi">130,000</div><div class="label">Combined impressions</div></div>
+<div class="card"><div class="label">Blended CPL</div><div class="kpi">₹267</div><div class="label">Spend ÷ leads</div></div>
+<div class="card"><div class="label">Site visits booked</div><div class="kpi">28</div><div class="label">Booked, not necessarily attended</div></div>
+</div>
+<section class="card"><h2>Leads by brand</h2><div class="chart">
+<div class="barwrap"><div class="bar" style="height:112px"></div><div class="barlabel">Khatri<br>56</div></div>
+<div class="barwrap"><div class="bar" style="height:140px"></div><div class="barlabel">Dream Nest<br>70</div></div>
+<div class="barwrap"><div class="bar" style="height:84px"></div><div class="barlabel">Key Castle<br>42</div></div>
+</div></section>
+<section class="card" style="margin-top:16px"><h2>Brand comparison</h2><table><thead><tr><th>Metric</th><th>Khatri Estates</th><th>Dream Nest</th><th>Key Castle</th></tr></thead><tbody>
+<tr><td>Ad spend</td><td>₹14,000</td><td>₹16,800</td><td>₹14,000</td></tr>
+<tr><td>Impressions</td><td>40,000</td><td>52,000</td><td>38,000</td></tr>
+<tr><td>Clicks</td><td>800</td><td>1,040</td><td>760</td></tr>
+<tr><td>CTR</td><td>2.00%</td><td>2.00%</td><td>2.00%</td></tr>
+<tr><td>CPC</td><td>₹17.50</td><td>₹16.15</td><td>₹18.42</td></tr>
+<tr><td>Leads</td><td>56</td><td>70</td><td>42</td></tr>
+<tr><td>CPL</td><td>₹250</td><td>₹240</td><td>₹333</td></tr>
+<tr><td>Qualified leads</td><td>22</td><td>30</td><td>19</td></tr>
+<tr><td>Cost per qualified lead</td><td>₹636</td><td>₹560</td><td>₹737</td></tr>
+<tr><td>Site visits booked</td><td>9</td><td>12</td><td>7</td></tr>
+</tbody></table></section>
+<p class="muted" style="font-size:12px;margin-top:22px">CTR = clicks ÷ impressions. CPC = spend ÷ clicks. CPL = spend ÷ leads. Cost per qualified lead = spend ÷ qualified leads. No sales, revenue or ROAS are claimed.</p>
+</main></body></html>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+<rect width="1080" height="1350" fill="#f7f9fc"/>
+<circle cx="930" cy="160" r="230" fill="#1749B8" opacity=".08"/>
+<circle cx="80" cy="1190" r="250" fill="#1749B8" opacity=".06"/>
+<text x="82" y="105" font-family="Arial,sans-serif" font-size="28" font-weight="700" letter-spacing="3" fill="#11264A">DREAM NEST</text>
+<text x="82" y="190" font-family="Arial,sans-serif" font-size="20" letter-spacing="4" fill="#1749B8">PROPERTY DISCOVERY</text>
+<rect x="82" y="260" width="916" height="520" rx="28" fill="#e7edf7"/>
+<path d="M160 690 L320 470 L480 590 L650 390 L900 690 Z" fill="#1749B8" opacity=".18"/>
+<path d="M160 690 L320 560 L480 650 L650 500 L900 690 Z" fill="#11264A" opacity=".16"/>
+<rect x="130" y="720" width="820" height="2" fill="#d7dfeb"/>
+<text x="82" y="900" font-family="Arial,sans-serif" font-size="66" font-weight="700" fill="#11264A">Find your space in Pune.</text>
+<text x="82" y="980" font-family="Arial,sans-serif" font-size="66" font-weight="700" fill="#11264A"></text>
+<text x="82" y="1070" font-family="Arial,sans-serif" font-size="27" fill="#526079">Residential and commercial property discovery.</text>
+<rect x="82" y="1160" width="330" height="82" rx="41" fill="#1749B8"/>
+<text x="247" y="1212" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#fff">EXPLORE</text>
+<text x="82" y="1300" font-family="Arial,sans-serif" font-size="17" fill="#7b8799">CONCEPT CREATIVE · NOT A LIVE PROPERTY LISTING</text>
+</svg>
