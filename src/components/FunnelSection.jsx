@@ -51,7 +51,7 @@ export default function FunnelSection() {
         {showOriginalSvg ? (
           <div className="apple-card rounded-[24px] p-6 sm:p-8 flex justify-center bg-white">
             <img
-              src="/assets/svgs/campaign_funnel.svg"
+              src={`${import.meta.env.BASE_URL}assets/svgs/campaign_funnel.svg`}
               alt="Supplied shared campaign funnel SVG diagram"
               className="w-full max-w-[680px] h-auto rounded-2xl border border-[#E7EAF0]"
             />
